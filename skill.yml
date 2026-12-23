@@ -1,0 +1,20 @@
+metadata:
+  organization: QuantSkills
+  organization_url: https://github.com/quantskills
+  repository: skill-trade-review
+  repository_url: https://github.com/quantskills/skill-trade-review
+  project_type: skill
+  collection: 08.daily-review
+  license: GPL-3.0-only
+  maintainer: abgyjaguo
+runtimes:
+  claude-code:
+    declaration: SKILL.md
+  codex:
+    declaration: SKILL.md
+  cursor:
+    declaration: SKILL.md
+  hermes:
+    declaration: SKILL.md
+  openclaw:
+    declaration: SKILL.md
